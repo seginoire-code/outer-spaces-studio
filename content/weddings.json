@@ -1,0 +1,71 @@
+{
+  "seo_title": "Durango Wedding Photographer | Southwest Colorado | {name}",
+  "seo_description": "Wedding photographer in Durango, Colorado for mountain, ranch and in-town weddings across La Plata County, Pagosa Springs, Telluride and the Four Corners.",
+  "banner_image": {
+    "image": "photos/horseback-below-peaks.jpg",
+    "alt": "Bride and groom riding horses through a meadow below rugged mountain peaks",
+    "focus": "55% 60%"
+  },
+  "banner_label": "Weddings · La Plata County & beyond",
+  "banner_heading": "Durango wedding photography",
+  "banner_text": "Documentary coverage for mountain, ranch and in-town weddings, with portraits that make the most of where you chose to get married.",
+  "intro_heading": "All your people, one great day",
+  "intro_text": "I photograph weddings the way I photograph elopements: mostly candid, with a bit of direction when it helps. You’ll get the important moments, the family photos your grandparents will ask for and the small in-between things you missed while it was happening.\n\nSouthwest Colorado venues come with their own challenges, like midday high-altitude sun, afternoon storms and short fall evenings. I plan your timeline around them so your portraits land in the best light of the day.",
+  "side_image": {
+    "image": "photos/backlit-kiss-pines.jpg",
+    "alt": "Backlit bride and groom kissing in golden evening light among pine trees",
+    "focus": "45% 50%"
+  },
+  "side_caption": "Golden hour · Southwest Colorado",
+  "packages_label": "Collections",
+  "packages_heading": "Wedding collections",
+  "price_note": "Pricing varies depending on the service and typically ranges from {price_range}. Tell me what you have in mind and I’ll send a custom quote.",
+  "packages": [
+    {
+      "name": "Intimate",
+      "items": [
+        "6 hours of coverage",
+        "Timeline planning",
+        "Online gallery with print rights"
+      ]
+    },
+    {
+      "name": "Full day",
+      "items": [
+        "8 to 10 hours of coverage",
+        "Second photographer",
+        "Engagement or adventure session"
+      ]
+    },
+    {
+      "name": "Wedding + adventure",
+      "items": [
+        "Everything in Full day",
+        "Sunrise or day-after mountain session",
+        "Heirloom album"
+      ]
+    }
+  ],
+  "faq_label": "Wedding FAQ",
+  "faq_heading": "Good to know",
+  "faqs": [
+    {
+      "question": "How many hours of coverage do we need?",
+      "answer": "Most weddings with 50 to 150 guests are well covered in 8 hours, from getting ready through the first part of the reception. Smaller weddings often need 6."
+    },
+    {
+      "question": "Do you bring a second photographer?",
+      "answer": "A second photographer is included in the Full Day collection and can be added to any other. It’s worth it for weddings over about 100 guests or when you get ready in separate places."
+    },
+    {
+      "question": "Do you photograph weddings outside Durango?",
+      "answer": "Yes. I regularly cover weddings in Pagosa Springs, Silverton, Ouray, Telluride, Mancos, Cortez and Farmington. Travel within the Four Corners is included."
+    },
+    {
+      "question": "Can we add an adventure session?",
+      "answer": "Yes, and I recommend it. Many couples add a sunrise or day-after session on a mountain pass so they get relaxed portraits without leaving their guests."
+    }
+  ],
+  "cta_title": "Check your wedding date",
+  "cta_text": ""
+}

@@ -1,0 +1,18 @@
+{
+  "seo_title": "About {photographer} | Durango Elopement Photographer",
+  "seo_description": "Meet {photographer}, a Southwest Colorado photographer and writer published in Arizona Highways and Adventure Journal, now photographing adventure elopements and leading photography tours.",
+  "portrait": {
+    "image": "photos/stephen-headshot.jpg",
+    "alt": "Portrait of Stephen Eginoire, Durango elopement and adventure photographer",
+    "focus": "50% 30%"
+  },
+  "portrait_caption": "{photographer} · Durango, CO",
+  "label": "About",
+  "heading": "Hi, I’m {first}",
+  "lede": "I’m a photographer and writer rooted in Southwest Colorado. My work explores the complexity of place, above and below the surface.",
+  "text": "For years I’ve photographed the Colorado Plateau for magazines and books. My images and stories have appeared in Arizona Highways, Paddling Magazine, Adventure Journal, Men’s Journal, bioGraphic, Explorer’s Journal, The Colorado Plateau Advocate, the Aspen Daily News and The Durango Telegraph, and in *Lechuguilla: Discoveries in a Hidden Splendor*. From 2017 to 2022 I founded, edited and designed *The Gulch*.\n\nThat work has taught me how to find remote places, get people there safely and photograph them honestly. {name} is where I share it, with couples who want an adventurous elopement and with fellow photographers who want a guide to the backcountry.",
+  "button": "Say hello",
+  "portfolio_button": "See my editorial work",
+  "cta_title": "",
+  "cta_text": ""
+}

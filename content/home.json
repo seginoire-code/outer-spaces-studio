@@ -1,0 +1,194 @@
+{
+  "seo_title": "Durango Elopement & Wedding Photographer | {name}",
+  "seo_description": "Adventure elopement and wedding photographer in Durango, Colorado. Mountain, desert and family photography across the San Juans and the Four Corners. Check your date.",
+  "banner_image": {
+    "image": "photos/red-rock-pinnacle-sunset.jpg",
+    "alt": "Couple sharing a dip kiss on a red rock pinnacle at sunset during a desert elopement in the Four Corners region",
+    "focus": "38% 50%"
+  },
+  "banner_subtitle": "Southwest elopement photographer",
+  "intro_label": "Adventure elopements · Four Corners & beyond",
+  "intro_heading": "Go somewhere you’ve never been",
+  "intro_text": "{name} is for couples who want their elopement to be a real adventure: somewhere remote, wild and a little hard to reach. Think slot canyons at sunrise, a riverbank camp after days on the water, or a desert overlook with no one else around.\n\nI plan the whole trip with you. Every elopement package can include a location chosen just for you, along with the logistics and camping to get you there. It’s like a small honeymoon adventure with your own photographer along for the ride.",
+  "offers": [
+    {
+      "title": "Custom locations",
+      "text": "Places picked for your season, your fitness level and the kind of quiet you’re after."
+    },
+    {
+      "title": "Full logistics",
+      "text": "Timeline, permits, travel and local vendors, all handled so you only have to show up."
+    },
+    {
+      "title": "Camping & river trips",
+      "text": "Overnight camping packages and multi-day trips, from canyon country to the river."
+    }
+  ],
+  "intro_button": "Plan your adventure",
+  "collage": [
+    {
+      "image": "photos/paint-horse-pine-meadow.jpg",
+      "alt": "Bride and groom with a saddled paint horse grazing in a pine meadow",
+      "focus": "68% 50%"
+    },
+    {
+      "image": "photos/backlit-kiss-pines.jpg",
+      "alt": "Backlit bride and groom kissing in golden evening light among pine trees",
+      "focus": "45% 50%"
+    },
+    {
+      "image": "photos/red-rock-tower-blue-hour.jpg",
+      "alt": "Couple sharing a dip kiss beside a red sandstone tower at blue hour during a desert elopement",
+      "focus": "30% 60%"
+    },
+    {
+      "image": "photos/meadow-embrace-red-peaks.jpg",
+      "alt": "Bride and groom embracing in a mountain meadow with ponderosa pines and red peaks behind them",
+      "focus": "50% 60%"
+    }
+  ],
+  "about_image": {
+    "image": "photos/stephen-headshot.jpg",
+    "alt": "Portrait of Stephen Eginoire, Durango elopement and adventure photographer",
+    "focus": "50% 30%"
+  },
+  "about_image_small": {
+    "image": "photos/paint-horse-pine-meadow.jpg",
+    "alt": "Bride and groom with a saddled paint horse grazing in a pine meadow",
+    "focus": "68% 50%"
+  },
+  "about_label": "Behind the lens",
+  "about_heading": "Hi, I’m {first}. I’ve spent years photographing the far corners of the Colorado Plateau.",
+  "about_text": "I’m a photographer and writer rooted in Southwest Colorado. My editorial work has run in publications like Arizona Highways, Paddling Magazine, Adventure Journal and bioGraphic, and it has taken me into canyons, onto rivers and even underground.\n\nNow I bring that same sense of place to elopements. I know where to find the quiet spots, how to get there safely and where to stand when the light goes gold.",
+  "services_label": "What I photograph",
+  "services_heading": "Elopements · Weddings · Families",
+  "elopements_card_image": {
+    "image": "photos/red-rock-tower-blue-hour.jpg",
+    "alt": "Couple sharing a dip kiss beside a red sandstone tower at blue hour during a desert elopement",
+    "focus": "30% 60%"
+  },
+  "elopements_card_text": "Remote, adventurous elopements across the Southwest, with custom locations, full logistics and optional camping or river trips.",
+  "weddings_card_image": {
+    "image": "photos/meadow-embrace-red-peaks.jpg",
+    "alt": "Bride and groom embracing in a mountain meadow with ponderosa pines and red peaks behind them",
+    "focus": "50% 60%"
+  },
+  "weddings_card_text": "Full-day coverage for mountain, ranch and in-town weddings across La Plata County and the Four Corners.",
+  "families_card_image": {
+    "image": "photos/aspen-child-fall.jpg",
+    "alt": "Young child sitting on a curved aspen trunk surrounded by golden fall leaves near Durango",
+    "focus": "50% 50%"
+  },
+  "families_card_text": "Relaxed outdoor sessions along the Animas River, in the aspens or wherever your kids like to explore.",
+  "price_note": "Pricing varies depending on the service and typically ranges from {price_range}. Tell me what you have in mind and I’ll send a custom quote.",
+  "highlights_heading": "Highlights",
+  "highlights": [
+    {
+      "image": "photos/red-rock-pinnacle-sunset.jpg",
+      "alt": "Couple sharing a dip kiss on a red rock pinnacle at sunset during a desert elopement in the Four Corners region",
+      "focus": "38% 50%"
+    },
+    {
+      "image": "photos/red-rock-tower-blue-hour.jpg",
+      "alt": "Couple sharing a dip kiss beside a red sandstone tower at blue hour during a desert elopement",
+      "focus": "30% 60%"
+    },
+    {
+      "image": "photos/horseback-below-peaks.jpg",
+      "alt": "Bride and groom riding horses through a meadow below rugged mountain peaks",
+      "focus": "58% 50%"
+    },
+    {
+      "image": "photos/backlit-kiss-pines.jpg",
+      "alt": "Backlit bride and groom kissing in golden evening light among pine trees",
+      "focus": "45% 50%"
+    },
+    {
+      "image": "photos/aspen-child-fall.jpg",
+      "alt": "Young child sitting on a curved aspen trunk surrounded by golden fall leaves near Durango",
+      "focus": "50% 50%"
+    },
+    {
+      "image": "photos/paint-horse-pine-meadow.jpg",
+      "alt": "Bride and groom with a saddled paint horse grazing in a pine meadow",
+      "focus": "68% 50%"
+    },
+    {
+      "image": "photos/meadow-embrace-red-peaks.jpg",
+      "alt": "Bride and groom embracing in a mountain meadow with ponderosa pines and red peaks behind them",
+      "focus": "50% 60%"
+    }
+  ],
+  "highlights_button": "View elopements",
+  "tours_image": {
+    "image": "",
+    "alt": "Small group photography tour in golden aspens in Southwest Colorado",
+    "focus": ""
+  },
+  "tours_image_small": {
+    "image": "",
+    "alt": "Overnight camping photography tour under a starry desert sky",
+    "focus": ""
+  },
+  "tours_label": "For photographers",
+  "tours_heading": "Photography tours to remote places",
+  "tours_text": "Bring your own camera and let {first} take you somewhere worth photographing. Tours are private or small-group and built around what you love to shoot, from fall color and wild mushrooms to birds, night skies and multi-day camping trips.\n\nThey’re a good fit for anyone who finally has time to chase the light, including plenty of recently retired photographers. We set the pace around your comfort level, and {first} handles the route, the timing and the logistics.",
+  "tours_button": "Explore photo tours",
+  "band_image": {
+    "image": "photos/horseback-below-peaks.jpg",
+    "alt": "Bride and groom riding horses through a meadow below rugged mountain peaks",
+    "focus": "55% 15%"
+  },
+  "band_label": "From the San Juans to the desert",
+  "band_heading": "Four Corners elopements",
+  "band_text": "Alpine lakes, 11,000-foot passes and red rock towers, all within a day of Durango.",
+  "band_button": "Explore locations",
+  "places_label": "Where we can go",
+  "places_heading": "A few favorite places",
+  "places_text": "Each one needs different timing and permits. I’ll help you pick the right fit for your season and how far you want to hike.",
+  "places": [
+    {
+      "name": "Molas Pass",
+      "detail": "10,910 ft · 1 hr from Durango",
+      "text": "Big views with almost no hiking. Good for families and grandparents."
+    },
+    {
+      "name": "Ice Lake Basin",
+      "detail": "~12,250 ft · Silverton",
+      "text": "Turquoise lakes and wildflowers for couples up for a full-day hike."
+    },
+    {
+      "name": "Red Mountain Pass",
+      "detail": "11,018 ft · Ouray",
+      "text": "Rust-red peaks, old mining cabins and peak fall color."
+    },
+    {
+      "name": "Valley of the Gods",
+      "detail": "Desert · SE Utah",
+      "text": "Sandstone towers and open sky, about two and a half hours west."
+    }
+  ],
+  "places_button": "Full location guide",
+  "faq_label": "Questions",
+  "faq_heading": "Before you reach out",
+  "faqs": [
+    {
+      "question": "Where are you based, and how far do you travel?",
+      "answer": "I live in Durango, Colorado and photograph across the San Juan Mountains and the Four Corners: Silverton, Ouray, Telluride, Pagosa Springs, Cortez, Farmington, Bluff and Moab. Travel within the region is included in most collections, and I’m happy to quote anywhere else."
+    },
+    {
+      "question": "What is an elopement?",
+      "answer": "An elopement is a wedding built around the two of you instead of a big event. It can be just you and an officiant on a mountain pass at sunrise, or a small group of family and friends. Most of my elopements have under 20 guests."
+    },
+    {
+      "question": "Do you help with permits and planning?",
+      "answer": "Yes. Every elopement includes planning help: location ideas matched to the season, timeline, permit guidance for national forest, BLM and park land, and recommendations for local officiants, florists and hair and makeup."
+    },
+    {
+      "question": "How far ahead should we book?",
+      "answer": "Summer and fall weekends in the San Juans book 9 to 14 months out. Weekdays and spring or late-fall dates are easier to get on shorter notice, so reach out even if your date is close."
+    }
+  ],
+  "cta_title": "",
+  "cta_text": ""
+}

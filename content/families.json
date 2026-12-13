@@ -1,0 +1,39 @@
+{
+  "seo_title": "Durango Family Photographer | Outdoor Family Photos | {name}",
+  "seo_description": "Relaxed outdoor family photo sessions in Durango, Colorado: Animas River, aspen groves and mountain meadows. Pricing varies by session, typically {price_range}.",
+  "banner_image": {
+    "image": "photos/aspen-child-fall.jpg",
+    "alt": "Young child sitting on a curved aspen trunk in a golden fall aspen grove in Southwest Colorado",
+    "focus": "50% 22%"
+  },
+  "banner_label": "Families · Durango, CO",
+  "banner_heading": "Outdoor family photos in Durango",
+  "banner_text": "Easygoing sessions where your kids can run around, throw rocks in the river and be themselves.",
+  "intro_heading": "Less posing, more playing",
+  "intro_text": "Family sessions last about an hour. We’ll start with a couple of quick group photos for the holiday card, then I’ll give you simple things to do together, like walking, racing or piggyback rides, and photograph what happens.\n\nPricing varies depending on the session and typically ranges from {price_range}. Every session includes a private online gallery of edited images with print rights. Extended family and multi-generation sessions are welcome.",
+  "intro_button": "Book a family session",
+  "side_image": {
+    "image": "photos/aspen-child-fall.jpg",
+    "alt": "Young child sitting on a curved aspen trunk surrounded by golden fall leaves near Durango",
+    "focus": "50% 50%"
+  },
+  "side_caption": "Family session · near Durango",
+  "faq_label": "Family session FAQ",
+  "faq_heading": "Planning your session",
+  "faqs": [
+    {
+      "question": "Where do family sessions happen?",
+      "answer": "Popular spots include the Animas River Trail, aspen groves north of town and open meadows on the way to Purgatory. Your backyard or a favorite trail works too."
+    },
+    {
+      "question": "When is the best time of year?",
+      "answer": "Late September to early October for golden aspens, June for green meadows, and winter for snow sessions. Evenings give the softest light year-round."
+    },
+    {
+      "question": "What should we wear?",
+      "answer": "Coordinated, not matching. Choose two or three colors that sit well with the landscape, like rust, cream, denim or forest green, and shoes you can walk in. I send a style guide after booking."
+    }
+  ],
+  "cta_title": "Book your family session",
+  "cta_text": "Fall dates go first. Tell me how many people are coming and what time of year you’re hoping for."
+}

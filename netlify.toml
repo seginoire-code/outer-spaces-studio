@@ -1,0 +1,4 @@
+# Netlify reads this file automatically.
+[build]
+  command = "python3 build.py"
+  publish = "dist"

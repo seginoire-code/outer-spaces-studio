@@ -1,0 +1,140 @@
+{
+  "seo_title": "Four Corners & San Juan Mountains Elopement Locations | {name}",
+  "seo_description": "A photographer’s guide to elopement locations near Durango: Molas Pass, Ice Lake, Ouray, Telluride, Pagosa Springs, Mesa Verde country, Valley of the Gods and Moab.",
+  "label": "Location guide",
+  "heading": "Where to elope near Durango",
+  "intro": "The Four Corners puts alpine lakes, high passes and red rock desert within a few hours of each other. Here are the places I photograph most, with honest notes on access, timing and permits.",
+  "places": [
+    {
+      "name": "Durango & the Animas River",
+      "image": "",
+      "alt": "Elopement along the Animas River in Durango, Colorado",
+      "focus": "",
+      "facts": [
+        "6,512 ft",
+        "In town",
+        "Easy access"
+      ],
+      "text": "Riverside trails, red cliffs and historic downtown make a great setting for in-town weddings, family sessions and low-key elopements. It works year-round and is easy for guests who don’t want to hike.",
+      "best": "Best: May–Oct · evenings"
+    },
+    {
+      "name": "Molas Pass & Coal Bank Pass",
+      "image": "",
+      "alt": "Molas Pass elopement between Durango and Silverton",
+      "focus": "",
+      "facts": [
+        "10,910 ft",
+        "~1 hr north",
+        "Roadside views"
+      ],
+      "text": "These high passes on the San Juan Skyway, between Durango and Silverton, give huge views with very little walking. They’re a good pick when you want an alpine backdrop and have older or younger guests along.",
+      "best": "Best: late Jun–early Oct · sunrise"
+    },
+    {
+      "name": "Ice Lake Basin, Silverton",
+      "image": "",
+      "alt": "Ice Lake Basin hiking elopement near Silverton, Colorado",
+      "focus": "",
+      "facts": [
+        "~12,250 ft",
+        "Strenuous hike",
+        "Wildflowers"
+      ],
+      "text": "Bright turquoise lakes under 13,000-foot peaks, at the end of a demanding climb. This is for active couples who want a full adventure day. Plan for an early start to beat afternoon storms.",
+      "best": "Best: mid-Jul–Sep · early morning"
+    },
+    {
+      "name": "Ouray & Red Mountain Pass",
+      "image": "",
+      "alt": "Elopement near Ouray and Red Mountain Pass, Colorado",
+      "focus": "",
+      "facts": [
+        "11,018 ft",
+        "~2 hrs north",
+        "Jeep roads"
+      ],
+      "text": "The Million Dollar Highway leads to rust-colored peaks, mining-era cabins and some of the best fall color in Colorado. Add a Jeep tour to reach high alpine basins, then finish in the hot springs.",
+      "best": "Best: Sep for aspens · Jul for flowers"
+    },
+    {
+      "name": "Telluride",
+      "image": "",
+      "alt": "Telluride elopement in the San Juan Mountains",
+      "focus": "",
+      "facts": [
+        "8,750 ft",
+        "~2.5 hrs",
+        "Box canyon"
+      ],
+      "text": "A box canyon town surrounded by waterfalls and 13,000-foot peaks. You can take the free gondola to high viewpoints or pair your elopement with a weekend in town.",
+      "best": "Best: Jun–Oct"
+    },
+    {
+      "name": "Pagosa Springs",
+      "image": "",
+      "alt": "Pagosa Springs elopement in Southwest Colorado",
+      "focus": "",
+      "facts": [
+        "7,126 ft",
+        "~1 hr east",
+        "Hot springs"
+      ],
+      "text": "Forest, river and waterfall locations near town, with hot springs for afterward. It’s a good fit for small weddings and winter elopements.",
+      "best": "Best: year-round"
+    },
+    {
+      "name": "Mesa Verde Country, Mancos & Cortez",
+      "image": "",
+      "alt": "Elopement in the mesa country near Mesa Verde and Cortez, Colorado",
+      "focus": "",
+      "facts": [
+        "Mesa & canyon",
+        "~1 hr west",
+        "Big sky"
+      ],
+      "text": "Open mesas, sage and long sunset views over the Four Corners. Ceremonies inside Mesa Verde National Park need a special use permit from the park, and I photograph on nearby public and private land too.",
+      "best": "Best: spring & fall"
+    },
+    {
+      "name": "Valley of the Gods & Bluff, Utah",
+      "image": "",
+      "alt": "Red rock elopement in Valley of the Gods near Bluff, Utah",
+      "focus": "",
+      "facts": [
+        "Red rock desert",
+        "~2.5 hrs west",
+        "Remote"
+      ],
+      "text": "Sandstone towers, wide-open space and very dark night skies. It suits couples who want desert solitude, and it’s great for sunrise-to-stars elopements.",
+      "best": "Best: Mar–May & Sep–Nov"
+    },
+    {
+      "name": "Moab, Utah",
+      "image": "",
+      "alt": "Desert elopement near Moab, Utah",
+      "focus": "",
+      "facts": [
+        "Slickrock",
+        "~3 hrs northwest",
+        "Arches & canyons"
+      ],
+      "text": "Red rock arches, canyon rims and the Colorado River. Arches and Canyonlands National Parks each have their own ceremony permit rules, and nearby BLM land offers more flexibility.",
+      "best": "Best: spring & fall"
+    }
+  ],
+  "faq_label": "Location FAQ",
+  "faq_heading": "Timing & permits",
+  "faqs": [
+    {
+      "question": "What’s the best month to elope near Durango?",
+      "answer": "For alpine locations, mid-July through early October. September is the favorite for golden aspens and fewer storms. For desert locations in Utah, choose spring or fall to avoid summer heat."
+    },
+    {
+      "question": "How do permits work across the Four Corners?",
+      "answer": "Each land manager has its own rules. That includes the San Juan National Forest, the BLM, the National Park Service and, on tribal land, the tribal government. Some sites need permits weeks ahead. I’ll walk you through what your location needs."
+    }
+  ],
+  "cta_title": "Not sure which one fits?",
+  "cta_text": "Tell me your month, your guest list and how far you’d like to hike, and I’ll send back two or three ideas."
+}

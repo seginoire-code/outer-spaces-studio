@@ -1,0 +1,31 @@
+{
+  "name": "Outer Spaces Studio",
+  "photographer": "Stephen Eginoire",
+  "first": "Stephen",
+  "phone": "(913) 522-1320",
+  "email": "seginoire@gmail.com",
+  "instagram": "https://www.instagram.com/eginoire_photo",
+  "portfolio": "https://www.stepheneginoire.com/about",
+  "city": "Durango",
+  "region": "CO",
+  "zip": "81301",
+  "domain": "https://outerspacesstudio.com",
+  "price_range": "$500–$1,000 per day",
+  "booking_line": "Now booking 2027 & 2028",
+  "cta_title": "Tell me about your plans",
+  "cta_text": "Share your date, the kind of place you’re picturing and roughly how many people are coming. I reply within two business days.",
+  "footer_text": "Adventure elopement, wedding and family photographer based in Durango, Colorado.",
+  "areas": [
+    "Durango, CO",
+    "La Plata County",
+    "Silverton, CO",
+    "Ouray, CO",
+    "Telluride, CO",
+    "Pagosa Springs, CO",
+    "Cortez, CO",
+    "Mancos, CO",
+    "Farmington, NM",
+    "Bluff, UT",
+    "Moab, UT"
+  ]
+}

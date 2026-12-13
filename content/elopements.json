@@ -1,0 +1,139 @@
+{
+  "seo_title": "Durango & San Juan Mountains Elopement Photographer | {name}",
+  "seo_description": "Adventure elopement photography in Durango, Silverton, Ouray, Telluride and the Four Corners desert. Planning, permits and location scouting included. Check your date.",
+  "banner_image": {
+    "image": "",
+    "alt": "Adventure elopement on a mountain pass near Durango and Silverton, Colorado",
+    "focus": ""
+  },
+  "banner_label": "Elopements · Southwest Colorado, Utah & beyond",
+  "banner_heading": "Adventure elopements in the Southwest",
+  "banner_text": "Remote, wild and a little hard to reach. Slot canyons, river trips and backcountry camps, planned around the light, the season and the two of you.",
+  "intro_heading": "Your day, without the production",
+  "intro_text": "An elopement lets you spend the day doing something you love in a place that matters to you. Hike to an alpine lake at sunrise, read your vows on a pass above Silverton, then drive the Million Dollar Highway to dinner in Ouray. Or watch the sun set over sandstone towers in southeast Utah with your closest people.\n\nIf you want to go farther, I can build the whole trip: a slot canyon at sunrise, a few days on the river, or a desert camp with no one else around. It’s a small honeymoon adventure with your own photographer along.\n\nI’ll help you choose a location that fits your season, fitness level and guest list, then plan the logistics and the timeline around the best light.",
+  "side_image": {
+    "image": "",
+    "alt": "Four Corners desert elopement at sunrise",
+    "focus": ""
+  },
+  "side_caption": "Four Corners desert · sunrise",
+  "included_label": "Every package includes",
+  "included_heading": "A photographer, a guide and a trip planner",
+  "included": [
+    {
+      "title": "Location scouting",
+      "text": "I scout your first-choice spot and a backup or two ahead of time, so weather or a road closure won’t derail the day."
+    },
+    {
+      "title": "Trip planning & logistics",
+      "text": "Routes, timing, lodging or campsites, and who needs to be where. I keep track of it all so you don’t have to."
+    },
+    {
+      "title": "Permit research",
+      "text": "Land rules vary across forest, BLM, park and tribal land. I find out what your location needs and walk you through it."
+    },
+    {
+      "title": "Camping & multi-day options",
+      "text": "Add an overnight camp, a canyon hike or a river trip, matched to your experience and comfort level."
+    },
+    {
+      "title": "Trusted local vendors",
+      "text": "Recommendations for officiants, florists, hair and makeup, outfitters and places to stay."
+    },
+    {
+      "title": "Travel in the Four Corners",
+      "text": "Travel within the Four Corners region is included. Trips farther afield are quoted individually."
+    },
+    {
+      "title": "A trail-ready kit",
+      "text": "First aid, headlamps, water, snacks, hand warmers, bobby pins and the small fixes nobody remembers to pack."
+    },
+    {
+      "title": "A guide on the day",
+      "text": "I lead the way, keep an eye on the weather and the clock, and help you relax and enjoy it."
+    },
+    {
+      "title": "Your full gallery",
+      "text": "Every edited image in a private online gallery, ready to share and print, within about six weeks."
+    }
+  ],
+  "steps_label": "How it works",
+  "steps_heading": "From inquiry to “we did it”",
+  "steps": [
+    {
+      "title": "Inquire",
+      "text": "Tell me your season, your rough idea and who’s coming. We’ll set up a call."
+    },
+    {
+      "title": "Plan",
+      "text": "Location shortlist, permit guidance, timeline and vendor recommendations."
+    },
+    {
+      "title": "Elope",
+      "text": "I guide you through the day and photograph everything from getting ready to the last light."
+    },
+    {
+      "title": "Relive it",
+      "text": "A fully edited online gallery, ready to share and print, within about six weeks."
+    }
+  ],
+  "packages_label": "Collections",
+  "packages_heading": "Elopement collections",
+  "price_note": "Pricing varies depending on the service and typically ranges from {price_range}. Tell me what you have in mind and I’ll send a custom quote.",
+  "packages": [
+    {
+      "name": "Half day",
+      "items": [
+        "Up to 4 hours of coverage",
+        "One main location",
+        "Planning guide and location help",
+        "Online gallery with print rights"
+      ]
+    },
+    {
+      "name": "Full day",
+      "items": [
+        "Up to 10 hours of coverage",
+        "Two or more locations",
+        "Sunrise or sunset adventure",
+        "Full planning and permit guidance"
+      ]
+    },
+    {
+      "name": "Multi-day",
+      "items": [
+        "Coverage across 2 to 3 days",
+        "Mountains and desert in one trip",
+        "Welcome dinner or rehearsal included",
+        "Everything in Full day"
+      ]
+    }
+  ],
+  "faq_label": "Elopement FAQ",
+  "faq_heading": "Planning questions",
+  "faqs": [
+    {
+      "question": "Do we need a permit to elope in the San Juan Mountains?",
+      "answer": "Often, yes. Ceremonies on San Juan National Forest land, BLM land and in national parks such as Mesa Verde can require a special use permit, and rules differ by site and group size. I’ll tell you what your location needs and how to apply as part of planning."
+    },
+    {
+      "question": "How do we get married legally in Colorado?",
+      "answer": "Colorado allows self-solemnization, so you can sign your own marriage license without an officiant. You pick up the license in person at any Colorado county clerk’s office, such as La Plata County in Durango, before the ceremony."
+    },
+    {
+      "question": "What if the weather turns?",
+      "answer": "Mountain weather changes fast, especially July and August afternoons. We plan sunrise or evening timelines, pick a backup location and keep a flexible window. If conditions are unsafe, we move or reschedule."
+    },
+    {
+      "question": "Can our families come?",
+      "answer": "Absolutely. Many of my elopements include parents, kids or a few close friends. We’ll pick a location with an access level that works for everyone."
+    },
+    {
+      "question": "Do you follow Leave No Trace?",
+      "answer": "Yes. I keep groups small, stay on durable surfaces, skip confetti and loose petals, and don’t geotag sensitive spots."
+    }
+  ],
+  "after_faq": "Still choosing a spot? Read the [Four Corners elopement location guide](locations.html).",
+  "cta_title": "Let’s find your spot",
+  "cta_text": ""
+}

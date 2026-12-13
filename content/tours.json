@@ -1,0 +1,94 @@
+{
+  "seo_title": "Southwest Colorado Photography Tours | {name}",
+  "seo_description": "Private and small-group photography tours to remote places in Southwest Colorado and the Four Corners: fall color, mushroom scouting, birding and multi-day camping trips.",
+  "label": "For photographers",
+  "heading": "Photography tours to remote places",
+  "intro": "Bring your own camera. {first} will take you to the back roads, high forests and canyon country of Southwest Colorado and the Four Corners, at the right time of day and at a pace that suits you.",
+  "image": {
+    "image": "",
+    "alt": "Small group photography tour in golden aspens in Southwest Colorado",
+    "focus": ""
+  },
+  "image_small": {
+    "image": "",
+    "alt": "Overnight camping photography tour under a starry desert sky",
+    "focus": ""
+  },
+  "story_heading": "Time to chase the light",
+  "story_text": "These tours are for people who love photography and finally have the time to travel for it. Many of our guests are recently retired and have a camera bag full of gear and a list of places they’ve always wanted to see.\n\n{first} has spent years photographing remote corners of the Colorado Plateau for magazines and books. He plans the route, scouts the spots, watches the weather and handles the logistics. You get to focus on the photographs.\n\nWant a few pointers along the way? He’s glad to help with composition, exposure, long lenses and night skies. Prefer to work on your own? He’ll just get you to the right place.",
+  "types_label": "Tours",
+  "types_heading": "What we can go looking for",
+  "types": [
+    {
+      "title": "Fall color",
+      "text": "Golden aspens on the high passes and back roads of the San Juans, timed to peak color in late September and early October."
+    },
+    {
+      "title": "Mushroom scouting",
+      "text": "The summer monsoon brings a burst of colorful fungi to the high forests. We go looking for them, then get close with macro lenses."
+    },
+    {
+      "title": "Birding",
+      "text": "Raptors, songbirds and waterfowl in their seasons, from river corridors to high-country meadows. Bring your longest lens."
+    },
+    {
+      "title": "Multi-day camping trips",
+      "text": "Overnight trips into canyon country and the backcountry, with sunrise, sunset and dark night skies right from camp."
+    },
+    {
+      "title": "Night skies",
+      "text": "Some of the darkest skies in the country are a short drive from Durango. Learn to photograph the Milky Way over red rock."
+    },
+    {
+      "title": "Your own idea",
+      "text": "Wildflowers, old mining towns, rivers, wildlife or a place you’ve always wanted to see. Tell us and we’ll build it."
+    }
+  ],
+  "includes_label": "Every tour includes",
+  "includes_heading": "You bring the camera. We handle the rest.",
+  "price_note": "Tour pricing varies with the length and type of trip and typically ranges from {price_range}. Tell us what you’d like to photograph and we’ll send a custom quote.",
+  "includes": [
+    {
+      "title": "A custom route",
+      "text": "Planned around your interests, the season and how far you want to walk."
+    },
+    {
+      "title": "Scouting & timing",
+      "text": "Locations checked ahead of time and a schedule built around the best light."
+    },
+    {
+      "title": "Logistics",
+      "text": "Directions, permits where needed and camping arrangements on overnight trips."
+    },
+    {
+      "title": "Field coaching",
+      "text": "As much or as little help with your camera as you’d like."
+    }
+  ],
+  "faq_label": "Photo tour FAQ",
+  "faq_heading": "Good to know",
+  "faqs": [
+    {
+      "question": "Do I need professional gear?",
+      "answer": "No. Bring the camera you love, whether that’s a full-frame body with long lenses or a good compact. I’ll help you get the most out of it and suggest anything worth renting for a specific trip."
+    },
+    {
+      "question": "What skill level are the tours for?",
+      "answer": "Any level. Some guests want coaching on composition, exposure and night photography. Others just want to be taken to the right place at the right time. We set the balance at the start."
+    },
+    {
+      "question": "How physically demanding are they?",
+      "answer": "It’s up to you. Some tours stay close to the car with short walks. Others are full hiking days or multi-day camping trips. We plan the route around your comfort and mobility."
+    },
+    {
+      "question": "Can you build a private tour?",
+      "answer": "Yes. Most tours are private or small-group and built around your dates, your interests and how far you want to go."
+    },
+    {
+      "question": "When is the best time to go?",
+      "answer": "Late September to early October for aspen color, the summer monsoon for mushrooms and wildflowers, spring and fall for bird migration and desert trips, and moonless nights year-round for stars."
+    }
+  ],
+  "cta_title": "Plan your photo tour",
+  "cta_text": "Tell us what you’d love to photograph, when you’d like to go and how many people are coming."
+}
